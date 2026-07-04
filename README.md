@@ -118,7 +118,7 @@ Pada layar **Jadwal** (`app/(tabs)/schedule.tsx`), list di-render menggunakan `S
 
 ---
 
-##  Visual Design - Soft Clay Campus UI
+## Visual Design - Soft Clay Campus UI
 Mengadopsi estetika **Claymorphism** yang konsisten dengan karakteristik:
 - **Warna Pastel & Lembut**: Menggunakan background abu-abu sangat muda (`#F4F6F9`), warna utama biru lembut (`#4D96FF`), dan aksen sian (`#06B6D4`).
 - **Rounded Besar**: Radius sudut 24px (`radius.xl`) untuk seluruh card dan radius 9999px (`radius.round`) untuk pill badge.
@@ -127,7 +127,7 @@ Mengadopsi estetika **Claymorphism** yang konsisten dengan karakteristik:
 
 ---
 
-## 📸 Screenshots & Antarmuka Aplikasi
+## Screenshots & Antarmuka Aplikasi
 
 Berikut adalah screenshot tampilan aplikasi **Sistem Jadwal Kuliah** saat dijalankan di perangkat:
 
