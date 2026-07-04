@@ -1,5 +1,8 @@
 # Sistem Jadwal Kuliah - React Native (Expo Go)
 
+Nama : Ahmad Zaini
+Kelas : 6D
+
 Aplikasi **Sistem Jadwal Kuliah** berbasis React Native yang dikembangkan menggunakan **Expo (Expo Go)** dengan **TypeScript**. Aplikasi ini mengimplementasikan konsep **Soft Clay Campus UI** (Claymorphism) secara konsisten dan terstruktur dengan design token yang rapi.
 
 ---
