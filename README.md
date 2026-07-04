@@ -4,7 +4,7 @@ Aplikasi **Sistem Jadwal Kuliah** berbasis React Native yang dikembangkan menggu
 
 ---
 
-## 🚀 Instalasi & Menjalankan Aplikasi
+##  Instalasi & Menjalankan Aplikasi
 
 ### Prasyarat
 Pastikan Anda sudah menginstal Node.js (versi terbaru direkomendasikan) di komputer Anda.
@@ -29,7 +29,7 @@ Pastikan Anda sudah menginstal Node.js (versi terbaru direkomendasikan) di kompu
 
 ---
 
-## 📁 Struktur Folder Project
+## Struktur Folder Project
 
 Aplikasi ini menggunakan struktur folder yang bersih dan modular (Clean Architecture):
 
@@ -65,7 +65,7 @@ Aplikasi ini menggunakan struktur folder yang bersih dan modular (Clean Architec
 
 ---
 
-## 🛠️ Detail Implementasi & Kebutuhan Praktikum
+##  Detail Implementasi & Kebutuhan Praktikum
 
 Sesuai dengan spesifikasi tugas praktikum, aplikasi ini menerapkan tiga jenis rendering list dasar pada React Native:
 
@@ -118,7 +118,7 @@ Pada layar **Jadwal** (`app/(tabs)/schedule.tsx`), list di-render menggunakan `S
 
 ---
 
-## 🎨 Visual Design - Soft Clay Campus UI
+##  Visual Design - Soft Clay Campus UI
 Mengadopsi estetika **Claymorphism** yang konsisten dengan karakteristik:
 - **Warna Pastel & Lembut**: Menggunakan background abu-abu sangat muda (`#F4F6F9`), warna utama biru lembut (`#4D96FF`), dan aksen sian (`#06B6D4`).
 - **Rounded Besar**: Radius sudut 24px (`radius.xl`) untuk seluruh card dan radius 9999px (`radius.round`) untuk pill badge.
